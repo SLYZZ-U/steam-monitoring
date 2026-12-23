@@ -2,6 +2,14 @@
 
 Offset TOML files for `OpenSteamTool.dll` (byte patterns and IPC specs), keyed by the SHA-256 of Steam's DLLs.
 
+## Supported versions
+
+```
+Steam client      : 1797911173
+steamclient64.dll : 86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1
+steamui.dll       : 8f56c8bc2de00ebc5768a3eedc3220a762f80a492d27a485f58e1379fb3c9145
+```
+
 ## Layout
 
 - Branch `pattern`
